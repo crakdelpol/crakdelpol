@@ -37,8 +37,8 @@ Esperienza pratica in un ambiente fortemente orientato alla qualità del codice.
 ## Qui un po' i miei pensieri
 
 <!-- BLOG-POST-LIST:START -->
+- [Al lavoro e a casa sono la stessa persona](https://www.matteopipitone.it/blog/la-stessa-persona/)
 - [Dal sentore all&#39;azione](https://www.matteopipitone.it/blog/dal-sentore-allazione/)
-- [Se ti pesa, è perché lo vedi](https://www.matteopipitone.it/blog/se-ti-pesa-e-perche-lo-vedi/)
 <!-- BLOG-POST-LIST:END -->
 
 Tutti i pensieri su [matteopipitone.it/blog](https://www.matteopipitone.it/blog) &nbsp;·&nbsp; [ideas](https://github.com/crakdelpol/ideas)
